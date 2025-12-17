@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  overflow: hidden; /* Hilangkan scrollbar */
+  background-color: #000;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+canvas {
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+#overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  z-index: 10;
+  text-align: center;
+  pointer-events: none; /* Biar klik tembus ke canvas */
+  mix-blend-mode: difference;
+}
+
+h1 {
+  font-size: 4rem;
+  letter-spacing: 0.5rem;
+  text-transform: uppercase;
+  margin: 0;
+  text-shadow: 0 0 20px rgba(255, 105, 180, 0.8);
+}
+
+p {
+  font-size: 1.2rem;
+  opacity: 0.8;
+  margin-top: 10px;
+}
